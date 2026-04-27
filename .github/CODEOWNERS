@@ -1,0 +1,15 @@
+# Default owner — solo project
+* @abhigyanranjan-pixel
+
+# Frontend
+/src/frontend/ @abhigyanranjan-pixel
+/web/          @abhigyanranjan-pixel
+
+# Infra / DevOps
+/.github/      @abhigyanranjan-pixel
+/infra/        @abhigyanranjan-pixel
+/deploy/       @abhigyanranjan-pixel
+
+# QA / tests
+/tests/        @abhigyanranjan-pixel
+/e2e/          @abhigyanranjan-pixel

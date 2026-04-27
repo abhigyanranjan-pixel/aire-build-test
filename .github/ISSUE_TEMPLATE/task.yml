@@ -1,0 +1,30 @@
+name: Task
+description: Task or chore
+title: "[Task] "
+labels: ["task"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - infra
+        - tech-debt
+        - documentation
+        - test
+        - enhancement
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+    validations:
+      required: true
+  - type: textarea
+    id: done_when
+    attributes:
+      label: Done When
+      description: How do we know this is complete?
+    validations:
+      required: true

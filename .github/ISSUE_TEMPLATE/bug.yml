@@ -1,0 +1,49 @@
+name: Bug
+description: Defect report
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: parent_story
+    attributes:
+      label: Parent Story
+      description: Related story (e.g., #42)
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - severity:critical
+        - severity:high
+        - severity:medium
+        - severity:low
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser / Platform
+      description: e.g., Chrome 124, iOS 17
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is broken?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Logs, screenshots, stack traces
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: dev / staging / prod
